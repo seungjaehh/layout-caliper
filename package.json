@@ -1,0 +1,13 @@
+{
+  "name": "layout-caliper",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "bin": {"layout-caliper": "./cli.js"},
+  "scripts": {"test": "node --test"},
+  "engines": {"node": ">=22"},
+  "license": "MIT",
+  "files": ["index.js", "cli.js", "index.test.js", "SECURITY.md"]
+}
+
